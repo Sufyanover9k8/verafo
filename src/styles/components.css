@@ -1848,6 +1848,7 @@ code {
 }
 @media (max-width: 1023px) { .auth-split { grid-template-columns: 1fr; } }
 
+
 /* Left panel: light mint wash, dark type. Two soft cyan glows drift behind the
    content so the panel breathes instead of sitting flat. Both are composited
    layers animated only with transform/opacity, and they stop entirely under
@@ -3246,3 +3247,17 @@ code {
 .csv-details .import-note code { font-family: var(--v-font-mono); font-size: var(--t-caption); color: var(--v-ink-100); }
 .csv-details .csv-pre { max-height: 220px; overflow: auto; }
 .order-import .file-input { display: none; }
+
+/* Phones: the sign-in form used to sit below a full screen of feature cards,
+   so a merchant had to scroll past marketing to log in. Keep the logo and the
+   one-line promise, drop the cards and badge, and bring the form up. */
+@media (max-width: 640px) {
+  .auth-split { min-height: 100svh; grid-template-rows: auto 1fr; }
+  .auth-left { padding: var(--s-6) var(--s-5) var(--s-4); gap: var(--s-4); }
+  .auth-left-title { font-size: 26px; line-height: 1.15; }
+  .auth-features,
+  .auth-trust-badge { display: none; }
+  .auth-right { align-items: flex-start; padding: var(--s-4) var(--s-4) var(--s-8); }
+  .auth-form-card { padding: var(--s-6) var(--s-5); box-shadow: var(--sh-2); }
+  .auth-form { margin-top: var(--s-6); }
+}

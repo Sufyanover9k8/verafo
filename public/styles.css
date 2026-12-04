@@ -2438,3 +2438,32 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 @media (max-width:820px){.app-band__qr{display:none}}
 @media (max-width:640px){.app-band__in{flex-direction:column;align-items:flex-start}}
 @media print{.app-band{display:none}}
+/* ============ PHONES: comparison table as stacked rows ============
+   On a phone the four-column table only showed the first plan; the rest
+   sat off-screen behind a sideways scroll nobody noticed. Here each feature
+   name spans the full width, the three plan values sit underneath it, and the
+   plan names stay pinned under the site header while you scroll. */
+@media (max-width:640px){
+  .tablewrap{overflow:visible}
+  .ctable{min-width:0}
+  .ctable__row{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ctable__row>.ctable__cell:first-child{grid-column:1/-1;padding:14px 14px 4px;font-size:13.5px;font-weight:600}
+  .ctable__row--head>.ctable__cell:first-child{display:none}
+  .ctable__row--head{position:sticky;top:var(--head-h);z-index:5;border-radius:var(--r-lg) var(--r-lg) 0 0;
+    box-shadow:0 1px 0 var(--line)}
+  .ctable__row--head .ctable__cell{padding:12px 6px;font-size:13px}
+  .ctable__cell{padding:6px 6px 14px;font-size:13px;line-height:1.35}
+  .ctable__row .ctable__cell:nth-child(2){border-left:0}
+  .ctable__row:hover:not(.ctable__row--head){background:none}
+}
+
+/* ============ PHONES: dashboard screenshot readable ============
+   Squeezed to phone width the desktop screenshot was too small to read.
+   Keep it at a readable size and let the visitor swipe across it. */
+@media (max-width:680px){
+  .dash__frame{overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+  .dash__frame img{width:760px;max-width:none;display:block}
+  .dash__frame::after{display:none}
+  .dash::after{content:"Swipe to see the whole dashboard \2192";display:block;margin-top:10px;
+    text-align:center;font-size:12.5px;color:var(--ink-3, var(--ink-2))}
+}
