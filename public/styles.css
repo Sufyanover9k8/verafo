@@ -2506,3 +2506,24 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   .faq__item summary{min-height:48px}
   .btn{min-height:46px}
 }
+
+/* ============ PLAN CARDS: cleaner feature rows ============
+   Checks sit on the first line of each feature instead of floating in the
+   middle of a wrapped paragraph, long features split into a title and a quiet
+   detail line, values in the Founder column line up with the title, and rows
+   breathe evenly on every screen size. */
+.tier__list{gap:0}
+.tier__list li{align-items:flex-start;min-height:0;padding-block:5px;line-height:1.4}
+.tier__list li::before{top:calc(5px + .7em);margin-top:-3px}
+.tier__list li > span{display:block;min-width:0}
+.tier__list li small{display:block;margin-top:2px;font-size:11.8px;line-height:1.45;font-weight:400;opacity:.72}
+.tier__list--valued li > em{align-self:flex-start;line-height:1.4;padding-top:1px}
+/* Only the Founder card's opening row ("Everything in Standard") is a step up;
+   on the other cards the first feature is an ordinary row. */
+.sec--pricing-dark .tier__list li:first-child{color:inherit}
+.sec--pricing-dark .tier__list:not(.tier__list--valued) li:first-child{color:#B9C6C8}
+.sec--pricing-dark .tier__list--valued li:first-child{color:#F2F6F6}
+@media (max-width:680px){
+  .tier__list li{font-size:13.6px;padding-block:6px}
+  .tier__list li small{font-size:12.4px}
+}
