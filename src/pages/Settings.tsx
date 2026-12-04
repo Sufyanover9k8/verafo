@@ -703,10 +703,9 @@ export function Settings() {
                     <div className="setting-title">Credits left</div>
                     <div className="setting-desc">
                       A buyer check is one credit and a call is two, whatever its length. Checks and
-                      calls each have their own allowance: Standard packs 1,500 checks a month then
-                      bills PKR 2 a check, and Founder One has no check limit at all. Calls are{' '}
-                      {credits?.includedCalls ?? 100} a month — the free plan's ten never reset — then
-                      PKR 40 a call on Standard or PKR 30 on Founder One.
+                      calls each have their own allowance: Standard packs 10,000 checks a month, and
+                      Founder One has no check limit at all. Calls are{' '}
+                      {credits?.includedCalls ?? 100} a month — the free plan's ten never reset.
                     </div>
                   </div>
                   <div className="setting-control">

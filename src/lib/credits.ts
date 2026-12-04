@@ -6,7 +6,7 @@ import { supabase } from './supabase'
  * Buyer checks and AI calls are two separate pools:
  *
  *   - A check is one credit. Free packs 100 a month and stops at zero.
- *     Standard 1,500 a month, then PKR 2 a check. Founder One has no check
+ *     Standard 10,000 a month, then PKR 2 a check. Founder One has no check
  *     limit at all.
  *   - A call is two credits whatever its length. Free includes ten calls in
  *     total, never per month. Standard 100 a month, then PKR 40 a call.

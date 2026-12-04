@@ -71,7 +71,7 @@ export const PLANS: PlanDef[] = [
     code: "standard",
     name: "Standard",
     pricePkr: 6999,
-    includedCredits: 1500,
+    includedCredits: 10000,
     overagePkrPerCredit: 2,
     unlimitedChecks: false,
     includedCalls: 100,
@@ -81,7 +81,7 @@ export const PLANS: PlanDef[] = [
     allowOverage: true,
     usageCeilingPkr: 100000,
     trialDays: 7,
-    tagline: "1,500 checks and 100 calls a month, then PKR 2 a check, PKR 40 a call.",
+    tagline: "10,000 checks and 100 AI voice calls a month, after a 7-day free trial with 5 test calls.",
   },
   {
     code: "founder",
@@ -96,8 +96,8 @@ export const PLANS: PlanDef[] = [
     callsOneTime: false,
     allowOverage: true,
     usageCeilingPkr: 100000,
-    trialDays: 45,
-    tagline: "Unlimited checks and 300 calls a month, then PKR 30 a call.",
+    trialDays: 7,
+    tagline: "Unlimited checks and 300 AI voice calls a month, after a 7-day free trial with 5 test calls.",
   },
 ];
 
